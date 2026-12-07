@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Yan Guilherme | Estudante de IA e dados",
     description:
-      "Consultoria de IA com resultado medido, o produto Persona e certificados Senac em Gestão de Dados e Business Intelligence com IA.",
+      "Mais de 30 horas por semana economizadas com IA, mais de 15 advogados mentorados em 3 meses, duas vezes semifinalista do Empreenda Senac e prata na OMASP.",
     type: "website",
     locale: "pt_BR",
   },

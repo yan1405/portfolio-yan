@@ -16,6 +16,11 @@ const personJsonLd = {
   email: `mailto:${EMAIL}`,
   address: { "@type": "PostalAddress", addressLocality: "São Paulo", addressCountry: "BR" },
   sameAs: [LINKEDIN, GITHUB],
+  award: [
+    "Medalha de prata na OMASP 2024",
+    "Classificado para a 2ª fase da OBMEP em 2022, 2023 e 2024",
+    "Semifinalista do Empreenda Senac em 2025 e 2026",
+  ],
   affiliation: { "@type": "EducationalOrganization", name: "Senac Lapa Tito" },
   knowsAbout: [
     "Python",
@@ -52,6 +57,7 @@ export default function Home() {
           </a>
           <nav className="nav" aria-label="Seções">
             <a href="#trajetoria">Trajetória</a>
+            <a href="#conquistas">Conquistas</a>
             <a href="#consultoria">Projetos</a>
             <a href="#habilidades">Habilidades</a>
             <a href="#formacao">Formação</a>
@@ -69,9 +75,10 @@ export default function Home() {
                 <div className="m intro w2 h2">
                   <h1 id="h-inicio">Yan Guilherme, estudante de IA e dados</h1>
                   <p className="lead">
-                    Aluno do Técnico em IA no Senac Lapa Tito, com conclusão prevista
-                    em 2027. Consultor de IA para pequenas e médias empresas e estagiário na Crescitech, com
-                    Python, SQL e análise de dados.
+                    Aluno do <strong>Técnico em IA</strong> (Senac Lapa Tito, conclusão
+                    prevista em 2027), <strong>consultor de IA</strong> para pequenas e
+                    médias empresas e estagiário na Crescitech. Eu tiro horas de trabalho
+                    repetitivo das equipes e ensino pessoas a usar IA.
                   </p>
                   <div className="frieze" aria-hidden="true">
                     <Motif kind="quarter" tone="cobalt" rot={0} index={0} />
@@ -99,16 +106,144 @@ export default function Home() {
                     <span className="unit">h por semana</span>
                   </div>
                   <p className="soft">
-                    economizadas em categorização e redação de minutas num escritório de
+                    economizadas em categorização e redação de minutas, num escritório de
                     advocacia
                   </p>
                 </div>
                 <div className="m m--sun num">
                   <div>
+                    <b>15+</b>
+                    <span className="unit">advogados</span>
+                  </div>
+                  <p>mentorados em 3 meses para usar IA no dia a dia</p>
+                </div>
+                <div className="m m--sky num">
+                  <div>
+                    <b>2×</b>
+                    <span className="unit">semifinalista</span>
+                  </div>
+                  <p className="soft">
+                    no Empreenda Senac, com o Invest AI (2025) e o Persona (2026)
+                  </p>
+                </div>
+                <div className="m num">
+                  <div>
+                    <b>3×</b>
+                    <span className="unit">na OBMEP</span>
+                  </div>
+                  <p className="soft">
+                    classificado para a 2ª fase em 2022, 2023 e 2024
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Trajetória: o fio da história */}
+        <section className="sec" id="trajetoria" aria-labelledby="h-trajetoria">
+          <div className="wrap">
+            <div className="wallbox">
+              <div className="wall">
+                <div className="m w2">
+                  <h2 id="h-trajetoria">Dos números à IA, e da IA ao resultado</h2>
+                  <p>
+                    Comecei na <strong>matemática</strong>: três classificações na OBMEP e
+                    uma <strong>prata</strong> na OMASP. Em 2025 levei esse raciocínio
+                    para <strong>dados e IA</strong>, e hoje ele funciona em{" "}
+                    <strong>empresas reais</strong>.
+                  </p>
+                </div>
+                <div className="m m--sky">
+                  <p className="meta">2022 a 2024</p>
+                  <h3>Números</h3>
+                  <p>
+                    <strong>OBMEP</strong> em 2022, 2023 e 2024, e{" "}
+                    <strong>prata na OMASP</strong>. Também estudei Mercado Financeiro
+                    (Finclass).
+                  </p>
+                </div>
+                <div className="m">
+                  <p className="meta soft">2025</p>
+                  <h3>Dados e IA</h3>
+                  <p>
+                    Entrei no <strong>Técnico em IA</strong>, criei o Invest AI e cheguei
+                    à <strong>semifinal</strong> do Empreenda Senac. Comecei a consultoria
+                    de IA e o estágio.
+                  </p>
+                </div>
+
+                <div className="m m--sun">
+                  <p className="meta">2026</p>
+                  <h3>Produto</h3>
+                  <p>
+                    Construí o <strong>Persona</strong>, um MVP de 18 telas, e voltei à{" "}
+                    <strong>semifinal</strong> do Empreenda Senac.
+                  </p>
+                </div>
+                <div className="m m--cobalt">
+                  <p className="meta">Agora</p>
+                  <h3>Trainee</h3>
+                  <p className="soft">
+                    Busco meu <strong>primeiro programa de trainee</strong> para aplicar
+                    dados e IA em desafios de negócio.
+                  </p>
+                </div>
+                <div className="m w2">
+                  <h3>Onde apliquei</h3>
+                  <ul className="list">
+                    <li>
+                      <strong>Consultor de IA</strong>, pequenas e médias empresas, 2025
+                      até hoje: diagnóstico de processos e dados, automação e treinamento
+                      de equipes.
+                    </li>
+                    <li>
+                      <strong>Estagiário</strong> na Crescitech, 2025 até hoje: projetos
+                      de IA de clientes e documentação em Markdown.
+                    </li>
+                    <li>
+                      <strong>Jovem Aprendiz</strong> no IMC SASTE, 2025: notas fiscais e
+                      faturas.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Conquistas em números */}
+        <section className="sec" id="conquistas" aria-labelledby="h-conquistas">
+          <div className="wrap">
+            <div className="wallbox">
+              <div className="wall">
+                <div className="m m--cobalt w2 h2">
+                  <h2 id="h-conquistas">Conquistas em números</h2>
+                  <p className="soft">
+                    <strong>Resultado no trabalho</strong>, medalha, classificações e
+                    horas de estudo. Todos estão no meu currículo, com ano.
+                  </p>
+                  <div className="actions">
+                    <a className="btn" href={CV} download>
+                      Baixar currículo em PDF
+                    </a>
+                  </div>
+                </div>
+                <div className="m m--sun num">
+                  <div>
+                    <b className="word">Prata</b>
+                    <span className="unit">OMASP, 2024</span>
+                  </div>
+                  <p>medalha na Olimpíada de Matemática das Escolas Estaduais de SP</p>
+                </div>
+                <div className="m num">
+                  <div>
                     <b aria-label="menos de 4">&lt;4</b>
                     <span className="unit">meses</span>
                   </div>
-                  <p>para todos os advogados usarem IA no dia a dia</p>
+                  <p className="soft">
+                    para todos os advogados do escritório usarem IA no dia a dia
+                  </p>
                 </div>
                 <div className="m m--sky num">
                   <div>
@@ -119,55 +254,14 @@ export default function Home() {
                 </div>
                 <div className="m num">
                   <div>
-                    <b>1.000</b>
-                    <span className="unit">h cada</span>
+                    <b>2.000</b>
+                    <span className="unit">h de certificados</span>
                   </div>
                   <p className="soft">
-                    certificados Senac em Gestão de Dados e em Business Intelligence com
-                    IA
+                    Senac, em Gestão de Dados e em Business Intelligence com IA (1.000 h
+                    cada)
                   </p>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Trajetória */}
-        <section className="sec" id="trajetoria" aria-labelledby="h-trajetoria">
-          <div className="wrap">
-            <div className="wallbox">
-              <div className="wall">
-                <div className="m w2">
-                  <h2 id="h-trajetoria">Trajetória</h2>
-                  <p>
-                    Desde 2025 estudo e aplico IA em empresas reais: diagnóstico de
-                    processos e de dados, automação e treinamento de equipes. Conclusão
-                    do técnico prevista para dezembro de 2027.
-                  </p>
-                </div>
-                <div className="m">
-                  <h3>Consultor de IA</h3>
-                  <p className="meta soft">Pequenas e médias empresas, 2025 até hoje</p>
-                  <p>
-                    Análise dos processos e dos dados do cliente, automação com Python e
-                    APIs de LLMs e letramento em IA para equipes.
-                  </p>
-                </div>
-                <div className="m">
-                  <h3>Estagiário</h3>
-                  <p className="meta soft">Crescitech, 2025 até hoje</p>
-                  <p>
-                    Manutenção de projetos de IA de clientes e documentação em Markdown.
-                  </p>
-                </div>
-                <div className="m">
-                  <h3>Jovem Aprendiz</h3>
-                  <p className="meta soft">IMC SASTE, 2025</p>
-                  <p>Análise, conferência e lançamento de notas fiscais e faturas.</p>
-                </div>
-                <Motif kind="rings" tone="sun" rot={0} index={1} />
-                <Motif kind="quarter" tone="cobalt" rot={90} index={2} />
-                <Motif kind="stripes" tone="sky" rot={0} index={3} />
               </div>
             </div>
           </div>
@@ -195,15 +289,17 @@ export default function Home() {
                 <div className="m">
                   <h3>Solução</h3>
                   <p>
-                    Modelo de IA personalizado com foco na confidencialidade dos dados,
-                    letramento em IA para toda a equipe e automação com skills.
+                    Modelo de IA personalizado com <strong>foco na confidencialidade</strong>{" "}
+                    dos dados, <strong>mentoria de mais de 15 advogados</strong> em 3 meses
+                    e automação com skills.
                   </p>
                 </div>
                 <div className="m m--sun w2 big">
                   <h3>Resultado</h3>
                   <p>
-                    Em menos de 4 meses, todos os advogados usavam IA no dia a dia, com
-                    mais de 30 horas de trabalho semanais economizadas.
+                    Em <strong>menos de 4 meses</strong>, todos os advogados usavam IA no
+                    dia a dia, com mais de <strong>30 horas</strong> de trabalho semanais
+                    economizadas.
                   </p>
                 </div>
                 <div className="m w2">
@@ -290,10 +386,13 @@ export default function Home() {
                   <h2 id="h-invest">Invest AI, educação financeira com IA</h2>
                   <p>
                     Plataforma com chatbot, calculadora e simulador de investimentos com
-                    dados de Selic e IPCA. Projeto em equipe no Empreenda Senac 2025.
+                    dados de Selic e IPCA. Meu primeiro projeto no Empreenda Senac.
                   </p>
                 </div>
-                <Motif kind="half" tone="cobalt" rot={90} index={1} />
+                <div className="m m--cobalt">
+                  <h3>Semifinalista do Empreenda Senac 2025</h3>
+                  <p className="soft">Projeto em equipe, antes do Persona.</p>
+                </div>
                 <Motif kind="dot" tone="sky" rot={0} index={2} />
                 <div className="m w2">
                   <h3>O que a plataforma tem</h3>
@@ -435,12 +534,12 @@ export default function Home() {
                 <div className="m m--sun">
                   <h3>Olimpíada de Matemática das Escolas Estaduais</h3>
                   <p className="meta">OMASP, 2024</p>
-                  <p>Medalha de prata.</p>
+                  <p><strong>Medalha de prata.</strong></p>
                 </div>
                 <div className="m">
                   <h3>Olimpíada Brasileira de Matemática das Escolas Públicas</h3>
-                  <p className="meta soft">OBMEP, 2022 e 2024</p>
-                  <p>Classificado para a 2ª fase.</p>
+                  <p className="meta soft">OBMEP, 2022, 2023 e 2024</p>
+                  <p>Classificado para a 2ª fase, <strong>3 vezes</strong>.</p>
                 </div>
               </div>
             </div>
@@ -455,8 +554,9 @@ export default function Home() {
                 <div className="m m--cobalt w2 h2">
                   <h2 id="h-contato">Contato</h2>
                   <p className="soft">
-                    Procuro meu primeiro programa de trainee em tecnologia e dados. Escreva
-                    por e-mail ou chame no LinkedIn.
+                    Procuro meu <strong>primeiro programa de trainee</strong> em tecnologia
+                    e dados. Se a vaga junta <strong>dados, IA e finanças</strong>, vamos
+                    conversar: escreva por e-mail ou chame no LinkedIn.
                   </p>
                   <div className="actions">
                     <a className="btn" href={`mailto:${EMAIL}`}>

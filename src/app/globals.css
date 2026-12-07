@@ -271,6 +271,28 @@ main {
   margin-top: auto;
 }
 
+/* Ênfase: marca-texto amarelo no branco e no céu; amarelo no cobalto; sublinhado no amarelo. */
+.m strong {
+  font-weight: 800;
+  color: var(--ink);
+  box-shadow: inset 0 -0.4em 0 var(--sun);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.m--cobalt strong {
+  color: var(--sun);
+  box-shadow: none;
+}
+.m--sun strong {
+  box-shadow: none;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+.meta {
+  letter-spacing: 0.02em;
+}
+
 /* ---------- Botões ---------- */
 .actions {
   display: flex;
@@ -369,6 +391,10 @@ main {
   margin-top: 6px;
   font-size: clamp(1.05rem, 7cqw, 1.3rem);
   font-weight: 800;
+}
+.num b.word {
+  font-size: clamp(2.2rem, 18cqw, 4rem);
+  letter-spacing: -0.03em;
 }
 .num p {
   font-size: 0.98rem;
@@ -541,7 +567,8 @@ main {
     display: none;
   }
   .nav a:nth-child(1),
-  .nav a:nth-child(4) {
+  .nav a:nth-child(4),
+  .nav a:nth-child(5) {
     display: none;
   }
   .mark span {
@@ -594,4 +621,37 @@ main {
     object-fit: contain;
     object-position: center top;
   }
+}
+
+/* Telas de 360px ou menos: uma coluna, para as palavras longas caberem. */
+@media (max-width: 360px) {
+  .wall {
+    --u: 0px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+  }
+  .w2,
+  .w3,
+  .w4,
+  .h2,
+  .grow-sm {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .wall > .tile {
+    display: none;
+  }
+  .num {
+    min-height: 200px;
+  }
+  .num .unit,
+  .m strong {
+    overflow-wrap: anywhere;
+  }
+}
+
+.m p,
+.m li {
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
