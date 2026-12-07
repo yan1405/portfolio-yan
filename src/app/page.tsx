@@ -20,6 +20,7 @@ const personJsonLd = {
     "Medalha de prata na OMASP 2024",
     "Classificado para a 2ª fase da OBMEP em 2022, 2023 e 2024",
     "Semifinalista do Empreenda Senac em 2025 e 2026",
+    "Classificado para a 2ª fase da Olimpíada Nacional de IA (ONIA) em 2025 e 2026",
   ],
   affiliation: { "@type": "EducationalOrganization", name: "Senac Lapa Tito" },
   knowsAbout: [
@@ -516,9 +517,9 @@ export default function Home() {
                   <p>Em julho de 2025.</p>
                 </div>
                 <div className="m">
-                  <h3>2ª Olimpíada Nacional de IA</h3>
-                  <p className="meta soft">ONIA</p>
-                  <p>Participação em novembro de 2025.</p>
+                  <h3>Olimpíada Nacional de Inteligência Artificial</h3>
+                  <p className="meta soft">ONIA, 2025 e 2026</p>
+                  <p>Classificado para a 2ª fase, <strong>2 vezes</strong>.</p>
                 </div>
 
                 <div className="m">
